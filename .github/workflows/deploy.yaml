@@ -1,5 +1,7 @@
 name: Deploy React app to GitHub Pages
-
+env:
+  VITE_API_SERVER_URL: ${{ vars.VITE_API_SERVER_URL }}
+  
 on:
   push:
     branches: [ main ]
