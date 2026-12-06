@@ -10,5 +10,5 @@ export default defineConfig({
         apply: 'serve',
     },
     plugins: [react(), tailwindcss()],
-    base: "/db-crud-app"
+    base: "/online-db-crud-app/"
 })
